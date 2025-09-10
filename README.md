@@ -1,4 +1,5 @@
 # mycollege
 This is my first repository
 <br>
-Author: Farmaan
+Author: Farmaan.Sk
+git
